@@ -23,7 +23,7 @@
 5. 제목은 명령어로 작성.
 6. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성.
 
-# 커밋 종류
+### 커밋 종류
 1. Feat : 새로운 기능 추가
 2. Fix : 버그 수정
 3. Docs : 문서 수정
@@ -39,4 +39,22 @@
 
 본문 (Optional)
 ```
+# Git 규칙
+
+1. feature 브랜치(branch)에서 작업
+2. develop에서 브랜치 생성
+3. develop과 master에 직접 푸시 X / 풀 리퀘스트 O
+4. Pull Request 생성 전 리베이스하는 동안 잠재적인 충돌 제거
+5. 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
+6. feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
+7. .gitignore 사용
+8. develop과 master 브랜치 보호
+
+# PR 규칙
+
+1. 새로운 모듈 설치시 PR message에 반드시 기재
+2. PR 올리기전에 branch 반드시 확인
+3. PR 올릴 경우 팀원들에게 공유
+4. PR 올릴 때 issue 카드 링크해서 작성
+5. 팀원에게 코드 리뷰 받은 뒤 본인이 merge
 
