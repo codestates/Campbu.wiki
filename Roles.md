@@ -1,0 +1,59 @@
+
+## 류현
+Team Leader
+
+Position: Back-End
+
+Github Id: [Ohney](https://github.com/Ohney)
+
+E-mail: yu633@naver.com
+
+<details>
+<summary>Roles</summary>
+
+</details>
+
+## 곽예찬
+
+Team Member
+
+Position: Back-End
+
+Github Id: [YeChan8812](https://github.com/YeChan8812)
+
+E-mail: rhkr4080@naver.com
+
+<details>
+<summary>Roles</summary>
+
+</details>
+
+## 백윤서
+
+Team Member
+
+Position: Front-End
+
+Github Id: [bgyoons](https://github.com/bgyoons)
+
+E-mail: gye04056@gmail.com
+
+<details>
+<summary>Roles</summary>
+
+</details>
+
+## 홍인열
+
+Team Member
+
+Position: Front-end
+
+Github Id: [hinyc](https://github.com/hinyc)
+
+E-mail: dlsduf@gmail.com
+
+<details>
+<summary>Roles</summary>
+
+</details>
