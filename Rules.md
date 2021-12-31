@@ -59,3 +59,29 @@
 4. PR 올릴 때 issue 카드 링크해서 작성
 5. 팀원에게 코드 리뷰 받은 뒤 본인이 merge
 
+# 이름 규칙
+- 변수 이름 : Camel-case
+> `clientLogin`
+
+- 파일 & 생성자 이름 : Pascal-case
+> `ClientSide`
+
+# Stack Version
+```
+[Common]
+- node 
+  v16.13.0
+- npm 
+  v8.1.0
+
+[Client]
+- React
+- TypeScript
+- React-router-dom
+- Recoil
+- Styled-Components & SCSS
+
+[Server]
+- 
+```
+
