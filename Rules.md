@@ -49,6 +49,7 @@
 6. feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
 7. .gitignore 사용
 8. develop과 master 브랜치 보호
+9. 전체 파일을 add 하지 않는다. ex) git add . -> X
 
 # PR 규칙
 
