@@ -1,4 +1,4 @@
-### [Wireframe](https://www.figma.com/file/BDDocB46kX6y7y5QyMx4rp/Untitled?node-id=0%3A1)
+### [Wireframe](https://www.figma.com/file/BDDocB46kX6y7y5QyMx4rp/Campbu?node-id=0%3A1)
 
 **`아직 이미지 삽입 못했습니다!!`**
 
