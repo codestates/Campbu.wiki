@@ -73,15 +73,5 @@
   v16.13.0
 - npm 
   v8.1.0
-
-[Client]
-- React
-- TypeScript
-- React-router-dom
-- Recoil
-- Styled-Components & SCSS
-
-[Server]
-- 
 ```
 
