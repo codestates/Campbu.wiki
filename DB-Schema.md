@@ -1,2 +1,2 @@
 [DB Schema](https://dbdiagram.io/d/61ba0abb8c901501c0f22996)
-![Campbu](https://user-images.githubusercontent.com/87600541/147754591-15c788e9-a8a4-47e0-8cb1-6847f34a26a1.png)
+!![스크린샷 2022-01-19 오후 4 18 53](https://user-images.githubusercontent.com/85062881/150082932-b86150ee-d99b-4f10-b9f1-e973be5472c1.png)
