@@ -1,1 +1,1 @@
-![스크린샷 2022-01-20 오후 3 28 45](https://user-images.githubusercontent.com/85062881/150285484-e2407d2c-48bc-4bf7-953f-fb6c8a04eb04.png)
+![스크린샷 2022-01-20 오후 4 18 48](https://user-images.githubusercontent.com/85062881/150291485-de2c4975-5a73-4569-8238-161153b33af6.png)
