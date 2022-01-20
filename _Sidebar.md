@@ -12,5 +12,3 @@
     - [API](https://github.com/codestates/Campbu/wiki/API-Document)
     - [Prototype](https://github.com/codestates/Campbu/wiki/Prototype)
     - [System Architecture](https://github.com/codestates/Campbu/wiki/System-Architecture)
-
-- Tech References
