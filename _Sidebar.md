@@ -6,6 +6,7 @@
 
 - Software Requirement
     - [Requirements](https://github.com/codestates/Campbu/wiki/Requirements)
+    - [Flow Chart](https://github.com/codestates/Campbu/wiki/Flowchart)
     - [DB Schema](https://github.com/codestates/Campbu/wiki/DB-Schema)
     - [Prototype](https://github.com/codestates/Campbu/wiki/Prototype)
     - [API](https://github.com/codestates/Campbu/wiki/API-Document)
