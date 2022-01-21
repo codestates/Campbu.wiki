@@ -3,6 +3,13 @@
 
 <details>
 <summary>소개 페이지</summary>
+<img width="989" alt="스크린샷 2022-01-21 오후 3 30 27" src="https://user-images.githubusercontent.com/73841260/150477832-b94c0b95-7c36-4d0d-8ef7-9e40d2c895f6.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 30 41" src="https://user-images.githubusercontent.com/73841260/150477852-09aeed37-778c-474e-bc28-8f618ca51ffe.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 30 51" src="https://user-images.githubusercontent.com/73841260/150477873-6de8aae3-90be-4f1d-8b58-213b51a5ddfa.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 31 06" src="https://user-images.githubusercontent.com/73841260/150477903-901cca8f-e1a5-43fd-8937-2d5765d19e2c.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 31 18" src="https://user-images.githubusercontent.com/73841260/150477917-587f8a7f-9f7c-4d58-8061-3979c98c5a51.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 31 29" src="https://user-images.githubusercontent.com/73841260/150477934-ca229b16-1983-4669-8504-27e34c233f3c.png">
+<img width="989" alt="스크린샷 2022-01-21 오후 3 31 41" src="https://user-images.githubusercontent.com/73841260/150477960-bcfa6b3c-6cbc-4895-ad90-df9554395dc0.png">
 
 </details>
 
