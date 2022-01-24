@@ -9,6 +9,126 @@ Github Id: [Ohney](https://github.com/Ohney)
 E-mail: yu633@naver.com
 
 <details>
+<div class="page-body">
+        <p id="1fac0be3-bfa3-4745-9cc4-69c1dc16ecdf" class="">Common</p>
+        <ol
+          type="1"
+          id="d74c2aba-02bc-46aa-8958-99dabbcaa4b2"
+          class="numbered-list"
+          start="1"
+        >
+          <li>DB 설계</li>
+        </ol>
+        <ol
+          type="1"
+          id="5537c3e2-056d-4900-b5b8-678543eae848"
+          class="numbered-list"
+          start="2"
+        >
+          <li>API 문서 작성</li>
+        </ol>
+        <ol
+          type="1"
+          id="5cbb3745-8bd0-463e-9238-183607773215"
+          class="numbered-list"
+          start="3"
+        >
+          <li>Architecture Diagram 작성</li>
+        </ol>
+        <p id="57a136c4-f7ff-49ad-81a1-225baa3792c7" class="">Back-End</p>
+        <ol
+          type="1"
+          id="b841d9a6-7db6-4516-8cce-fb49d4e8057a"
+          class="numbered-list"
+          start="1"
+        >
+          <li>
+            로그인 기능 구현
+            <ul id="09d70e02-0ae6-4f85-8470-bbf49729024e" class="bulleted-list">
+              <li style="list-style-type: disc">닉네임 중복확인</li>
+            </ul>
+            <ul id="00938125-918d-4728-9656-3e8603786c82" class="bulleted-list">
+              <li style="list-style-type: disc">이메일 중복확인</li>
+            </ul>
+            <ul id="075324bf-0668-482c-875c-0628bd173c8f" class="bulleted-list">
+              <li style="list-style-type: disc">
+                로그인, 로그아웃, Kakao, Google 소셜 로그인 구현
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <ol
+          type="1"
+          id="718e2349-6dea-4848-b1f7-636d6c4b2726"
+          class="numbered-list"
+          start="2"
+        >
+          <li>
+            계정 페이지 구현
+            <ul id="2fc8a3ab-1f10-465c-973a-10eade6dd4d2" class="bulleted-list">
+              <li style="list-style-type: disc">
+                계정 페이지 접속 시 회원정보 불러오기
+              </li>
+            </ul>
+            <ul id="73737953-7d86-4982-a89b-566ebee3854b" class="bulleted-list">
+              <li style="list-style-type: disc">회원정보 수정</li>
+            </ul>
+            <ul id="40bb725c-8cc5-4350-bfde-c1a81317666c" class="bulleted-list">
+              <li style="list-style-type: disc">회원탈퇴</li>
+            </ul>
+          </li>
+        </ol>
+        <ol
+          type="1"
+          id="49d9f1a4-b2f8-40a3-9ac5-480237738062"
+          class="numbered-list"
+          start="3"
+        >
+          <li>
+            목록 페이지 구현
+            <ul id="259c36ef-41b3-4a1d-8430-0f841fdddf3b" class="bulleted-list">
+              <li style="list-style-type: disc">빌린 목록 불러오기</li>
+            </ul>
+            <ul id="30260f1f-baa1-428d-bfbc-cb257677b83a" class="bulleted-list">
+              <li style="list-style-type: disc">빌려준 목록 불러오기</li>
+            </ul>
+            <ul id="7e41145f-89f0-4088-a598-c6ac0bf51975" class="bulleted-list">
+              <li style="list-style-type: disc">찜한 목록 불러오기</li>
+            </ul>
+            <ul id="04853c87-e3b9-41d2-b063-bc09190b9bbe" class="bulleted-list">
+              <li style="list-style-type: disc">내가 쓴 글 불러오기</li>
+            </ul>
+          </li>
+        </ol>
+        <ol
+          type="1"
+          id="3c2451c4-f0a2-4d60-a583-90a066007f25"
+          class="numbered-list"
+          start="4"
+        >
+          <li>
+            찜하기 기능 구현
+            <ul id="43834f8e-d276-453d-8d2f-6e6ec6c05ffe" class="bulleted-list">
+              <li style="list-style-type: disc">
+                찜하기 클릭 시 찜한 상품 저장
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <ol
+          type="1"
+          id="5ff189a2-d5ef-4130-bcdd-d8feb30ef31a"
+          class="numbered-list"
+          start="5"
+        >
+          <li>
+            Review 등록 기능 구현
+            <ul id="41a2242b-bca5-4df7-99a7-2ea41b8f9348" class="bulleted-list">
+              <li style="list-style-type: disc">반납 완료 후 회원 리뷰 저장</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
 <summary>Roles</summary>
 </details>
 
