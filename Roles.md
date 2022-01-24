@@ -9,8 +9,7 @@ Github Id: [Ohney](https://github.com/Ohney)
 E-mail: yu633@naver.com
 
 <details>
-<summary>Roles1</summary>
-<summary>Roles2</summary>
+<summary>Roles</summary>
 </details>
 
 ## 곽예찬
@@ -53,7 +52,7 @@ Github Id: [hinyc](https://github.com/hinyc)
 
 E-mail: dlsduf@gmail.com
 
-<details>
+<details>sfd
 <summary>Roles</summary>
 
 </details>
