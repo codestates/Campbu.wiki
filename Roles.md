@@ -126,5 +126,9 @@ E-mail: dlsduf@gmail.com
   </li>
 </ol>
 <summary>Roles</summary>
-
+- Works *눌러주세요*
+    1. 소개페이지
+        - 그림 및 텍스트 배치.
+        - 도로명 주소 API를 이용한 주소 검색 기능.
+        - 검색 결과 클릭시 바로 해당 검색결과로 이동되도록 구현
 </details>
