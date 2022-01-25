@@ -1,5 +1,5 @@
 ### Wireframe 
-#### [▶ Wireframe Figma Link](https://www.figma.com/file/BDDocB46kX6y7y5QyMx4rp/Campbu?node-id=0%3A1)
+#### [▶ Wireframe 링크](https://www.figma.com/file/BDDocB46kX6y7y5QyMx4rp/Campbu?node-id=0%3A1)
 
 <details>
 <summary>소개 페이지</summary>
