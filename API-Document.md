@@ -1,1 +1,1 @@
-### [API Document](https://ohney.gitbook.io/campbu/)
+### [API Document 링크](https://ohney.gitbook.io/campbu/)
